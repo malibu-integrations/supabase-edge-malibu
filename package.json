@@ -1,0 +1,13 @@
+{
+  "name": "@malibu-ai/supabase-edge",
+  "version": "0.1.0",
+  "description": "Supabase Edge Functions AI starter for Malibu",
+  "license": "MIT",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "scripts": {
+    "test": "node --test test/index.test.mjs"
+  },
+  "homepage": "https://malibu.tech/console/keys/?ref=ghsupabase",
+  "repository": "https://github.com/malibu-integrations/supabase-edge-malibu"
+}
